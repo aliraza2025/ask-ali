@@ -1,6 +1,6 @@
 {
  "site": "https://alirazaai.page",
- "builtAt": "2026-11-17T23:43:01.749Z",
+ "builtAt": "2026-11-30T20:19:10.705Z",
  "chunks": [
   {
    "id": 0,
@@ -48,7 +48,7 @@
    "pageTitle": "Ali Raza · Product Manager · Data Analyst · AI Builder",
    "heading": "Blue Ocean Window Cleaning",
    "url": "https://alirazaai.page/#portfolio-heading",
-   "text": "Blue Ocean Window Cleaning\nProblem\nBlue Ocean runs jobs, scheduling, and invoicing in HouseCall Pro, but quoting and personal-spend reimbursements needed custom workflows HCP doesn’t capture automatically.\nResult\nAs Business Operations Intern, gathered requirements from the owner and staff, then shipped a Next.js agentic estimate tool on Fly.io with HouseCall Pro integration and HCP-aligned expense workflows. A staffing model I built identified ~$3,400/month in potential slow-season savings.\nData Plane Notes\nCase Study 04\nOptimization\nPython"
+   "text": "Blue Ocean Window Cleaning\nProblem\nBlue Ocean runs jobs, scheduling, and invoicing in HouseCall Pro, but quoting and personal-spend reimbursements needed custom workflows HCP doesn’t capture automatically.\n11,482\nHCP jobs synced\n$73\nMean abs. error\n73%\nWithin 25%\nResult\nAs Business Operations Intern, gathered requirements from the owner and staff, then shipped a Next.js estimate tool on Fly.io from 11,482 HouseCall Pro jobs. The live predictor’s mean absolute error was $73, with 73% of quotes within 25% of the reference price. A staffing model I built also identified ~$3,400/month in potential slow-season savings.\nData Plane Notes\nCase Study 04\nOptimization\nPython"
   },
   {
    "id": 6,
@@ -784,7 +784,7 @@
    "pageTitle": "About this site · Ali Raza",
    "heading": "Changelog",
    "url": "https://alirazaai.page/about-this-site#changelog",
-   "text": "Changelog\nNov 17, 2026 Added Clearstead to Presentations .\nNov 12, 2026 Added a Walgreens digital product plan to Presentations .\nNov 11, 2026 irha.ai is now listed as past work. Published the Receipts launch article on DEV and released Receipts v0.1.1.\nNov 10, 2026 Released Receipts , open-source evidence-first PM skills for AI coding agents. Added a Work with me page for founders and teams, plus plain-text summaries of the site for AI assistants at /llms.txt and /llms-full.txt .\nNov 3, 2026 Added Field notes: my CrediClip and Blue Ocean estimator engineering notes now live on this site.\nNov 3, 2026 Moved the site to alirazaai.page. Old links redirect automatically.\nNov 3, 2026 Launched the “Ask my AI” assistant and a new studio homepage with Ali’s AI, an avatar you can type or talk to. Added Book a call, this page, and the Sources page.\nNov 2, 2026 Added irha.ai.\nOct 30, 2026 Added my Hugging Face profile. Accessibility pass: mobile menu, skip links, and button contrast.\nOct 29, 2026 Made the site easier for search engines to crawl: sitemap, robots.txt, and canonical tags.\nOct 26, 2026 Linked the Blue Ocean estimator engineering notes and the CrediClip data plane article.\nOct 22, 2026 Redesigned the Presentations page and added the Deel Local XI growth proposal.\nOct 16, 2026 Updated my CV for Fall 2026 and added the Presentations page."
+   "text": "Changelog\nNov 30, 2026 Surface the Blue Ocean estimate-tool metrics (11,482 jobs, $73 mean absolute error, 73% within 25%) on the homepage case study card.\nNov 17, 2026 Added Clearstead to Presentations .\nNov 12, 2026 Added a Walgreens digital product plan to Presentations .\nNov 11, 2026 irha.ai is now listed as past work. Published the Receipts launch article on DEV and released Receipts v0.1.1.\nNov 10, 2026 Released Receipts , open-source evidence-first PM skills for AI coding agents. Added a Work with me page for founders and teams, plus plain-text summaries of the site for AI assistants at /llms.txt and /llms-full.txt .\nNov 3, 2026 Added Field notes: my CrediClip and Blue Ocean estimator engineering notes now live on this site.\nNov 3, 2026 Moved the site to alirazaai.page. Old links redirect automatically.\nNov 3, 2026 Launched the “Ask my AI” assistant and a new studio homepage with Ali’s AI, an avatar you can type or talk to. Added Book a call, this page, and the Sources page.\nNov 2, 2026 Added irha.ai.\nOct 30, 2026 Added my Hugging Face profile. Accessibility pass: mobile menu, skip links, and button contrast.\nOct 29, 2026 Made the site easier for search engines to crawl: sitemap, robots.txt, and canonical tags.\nOct 26, 2026 Linked the Blue Ocean estimator engineering notes and the CrediClip data plane article."
   },
   {
    "id": 98,
@@ -792,7 +792,7 @@
    "pageTitle": "About this site · Ali Raza",
    "heading": "Changelog",
    "url": "https://alirazaai.page/about-this-site#changelog",
-   "text": "Oct 7, 2026 Published the CrediClip research write-up.\nSep 11, 2026 Added the Creative portfolio section."
+   "text": "Oct 22, 2026 Redesigned the Presentations page and added the Deel Local XI growth proposal.\nOct 16, 2026 Updated my CV for Fall 2026 and added the Presentations page.\nOct 7, 2026 Published the CrediClip research write-up.\nSep 11, 2026 Added the Creative portfolio section."
   },
   {
    "id": 99,
